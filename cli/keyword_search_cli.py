@@ -16,12 +16,6 @@ def main() -> None:
 
     args = parser.parse_args()
 
-    movie_dict = {}
-    with open('data/movies.json','r') as file:
-        movie_dict = json.load(file)
-    
-    counter = 0
-
     match args.command:
         case "search":
             print("Searching for:", args.query)
